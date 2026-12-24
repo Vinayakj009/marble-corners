@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Level designer</title>
+<link rel="stylesheet" href="/src/admin.css">
+</head>
+<body>
+<aside class="left">
+  <header><h1>Level designer</h1><a href="/">Open the game</a></header>
+  <ol id="levels"></ol>
+  <div class="row"><button id="new">New</button><button id="copy">Duplicate</button><button id="up" aria-label="Move level up">Up</button><button id="down" aria-label="Move level down">Down</button><button id="delete">Delete</button></div>
+</aside>
+<main>
+  <div class="tools" id="tools" role="toolbar" aria-label="Pieces"></div>
+  <div class="tools" id="options"></div>
+  <div class="stage"><canvas id="scene" aria-label="Level board"></canvas></div>
+  <p class="tip" id="tip"></p>
+</main>
+<aside class="right">
+  <div class="row"><button id="undo">Undo</button><button id="redo">Redo</button><button id="play">Play test</button><button id="save" class="go">Save</button></div>
+  <p id="status" role="status"></p>
+  <label>Name<input id="name" maxlength="40"></label>
+  <label>Hint<textarea id="hint" rows="3" maxlength="200"></textarea></label>
+  <div class="pair"><label>Columns<input id="w" type="number" min="4" max="14"></label><label>Rows<input id="h" type="number" min="4" max="14"></label></div>
+  <label>Time limit, in tiles rolled<input id="time" type="number" min="10" max="500"></label>
+  <section><h2>Check</h2><div id="check"></div></section>
+</aside>
+<script type="module" src="/src/admin.js"></script>
+</body>
+</html>

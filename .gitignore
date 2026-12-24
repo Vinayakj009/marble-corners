@@ -1,0 +1,5 @@
+node_modules
+dist
+level-backups
+dist-phone
+.DS_Store
